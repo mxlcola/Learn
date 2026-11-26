@@ -1,5 +1,10 @@
 # Learn 项目长期备忘
 
+## ⚠️ 本目录已非工作副本（2026-11-26 用户指定）
+- **实际工作目录已迁至 `E:\工作记录\Learn`**，今后所有读写都指向那里。
+- 本目录（`C:\Users\Te\Nutstore\1\Learn`）是旧副本，只读参考，不要在此改卡片。
+- 该规则也记在 `E:\工作记录\Learn\.workbuddy\memory\MEMORY.md` 顶部。
+
 ## TiddlyWiki 知识库（tiddlywiki.info + tiddlers/，约 1064 条）
 
 ### 条目体例
