@@ -5,7 +5,7 @@ due: 20270907133130361
 elapsed_days: 63.310782280092596
 lapses: 0
 last_review: 20261019133130361
-modified: 20260817103000000
+modified: 20261130160000000
 reps: 4
 scheduled_days: 323
 source-note: 结合 FDA、Cleveland Clinic 等口腔种植公开说明整理
@@ -13,10 +13,9 @@ source-url: https://www.fda.gov/medical-devices/dental-devices/dental-implants-w
 source-url-2: https://my.clevelandclinic.org/health/treatments/10903-dental-implants
 stability: 322.96246867175637
 state: 2
-tags: 种植体 牙冠 ?
+tags: 种植体 牙冠
 title: 基台与牙冠
 type: text/vnd.tiddlywiki
-
 [[基台]]和[[牙冠]]是种植牙上部修复的两个关键部件：[[种植体]]埋在牙槽骨里承担“人工牙根”的支撑作用，基台负责把种植体和上方修复体连接起来，牙冠则是口腔里看得见、实际参与咀嚼和美观的部分。
 
 !! 三段结构
